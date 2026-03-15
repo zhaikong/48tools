@@ -1,9 +1,9 @@
 {
   "name": "48tools",
-  "description": "工具合集，提供各种常用功能，包括口袋48直播、公演直播、A站、B站、视频裁剪等。",
+  "description": "\u5de5\u5177\u5408\u96c6\uff0c\u63d0\u4f9b\u5404\u79cd\u5e38\u7528\u529f\u80fd\uff0c\u5305\u62ec\u53e3\u888b48\u76f4\u64ad\u3001\u516c\u6f14\u76f4\u64ad\u3001A\u7ad9\u3001B\u7ad9\u3001\u89c6\u9891\u88c1\u526a\u7b49\u3002",
   "license": "GPL-3.0",
   "author": {
-    "name": "段昊辰",
+    "name": "\u6bb5\u660a\u8fb0",
     "email": "duanhaochen@126.com"
   },
   "scripts": {
@@ -12,13 +12,13 @@
     "lerna:install": "lerna bootstrap --force-local",
     "update-version": "milktea-esm update",
     "update-version:dev": "milktea-esm update --__DEV__",
-    "build": "node scripts/delivery.mjs",
-    "build:cn": "ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ ELECTRON_BUILDER_BINARIES_MIRROR=https://npmmirror.com/mirrors/electron-builder-binaries/ PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm run build",
-    "build:ci": "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm run build",
-    "build:png": "ffmpeg -i statics/titleBarIcon512.png -vf scale=128:128 app/titleBarIcon.png",
-    "build:icon": "ffmpeg -i statics/titleBarIcon512.png -vf scale=256:256 statics/titleBarIcon.ico",
-    "build:icns": "milktea-esm image2icns --imageEntry=\"statics/titleBarIcon512.png\" --imageOutput=\"./statics/titleBarIcon.icns\" --size=512",
-    "build:linuxPng": "ffmpeg -i statics/titleBarIcon512.png -vf scale=128:128 statics/titleBarIcon_linux.png",
+    "build": "node init && node scripts/delivery.mjs",
+    "build:cn": "node init && ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ ELECTRON_BUILDER_BINARIES_MIRROR=https://npmmirror.com/mirrors/electron-builder-binaries/ PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm run build",
+    "build:ci": "node init && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm run build",
+    "build:png": "node init && ffmpeg -i statics/titleBarIcon512.png -vf scale=128:128 app/titleBarIcon.png",
+    "build:icon": "node init && ffmpeg -i statics/titleBarIcon512.png -vf scale=256:256 statics/titleBarIcon.ico",
+    "build:icns": "node init && milktea-esm image2icns --imageEntry=\"statics/titleBarIcon512.png\" --imageOutput=\"./statics/titleBarIcon.icns\" --size=512",
+    "build:linuxPng": "node init && ffmpeg -i statics/titleBarIcon512.png -vf scale=128:128 statics/titleBarIcon_linux.png",
     "install:cn": "ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 yarn install",
     "install:cn:win": "set ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ && set PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 && yarn install",
     "install:ci": "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 yarn install",

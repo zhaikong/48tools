@@ -1,12 +1,12 @@
 {
   "name": "@48tools/postcss-plugin-remove-classnames",
   "version": "0.0.0",
-  "description": "删除指定的CSS className",
+  "description": "\u5220\u9664\u6307\u5b9a\u7684CSS className",
   "type": "commonjs",
   "main": "lib/index.cjs",
   "scripts": {
-    "start": "npm run clean && tsc --outDir lib --sourceMap --watch",
-    "dev": "npm run clean && tsc --outDir lib --sourceMap",
+    "start": "node init && npm run clean && tsc --outDir lib --sourceMap --watch",
+    "dev": "node init && npm run clean && tsc --outDir lib --sourceMap",
     "clean": "rimraf ./lib",
     "test": "node test/test.mjs"
   },

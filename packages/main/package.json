@@ -1,12 +1,12 @@
 {
   "name": "@48tools/main",
   "version": "4.19.4",
-  "description": "Electron主程序运行源代码",
+  "description": "Electron\u4e3b\u7a0b\u5e8f\u8fd0\u884c\u6e90\u4ee3\u7801",
   "license": "GPL-3.0",
   "scripts": {
-    "start": "npm run clean && tsc --outDir lib --sourceMap --watch",
-    "dev": "npm run clean && tsc --outDir lib --sourceMap",
-    "build": "npm run clean && node webpackBuild.mjs",
+    "start": "node init && npm run clean && tsc --outDir lib --sourceMap --watch",
+    "dev": "node init && npm run clean && tsc --outDir lib --sourceMap",
+    "build": "node init && npm run clean && node webpackBuild.mjs",
     "clean": "rimraf ./lib && rimraf ./.lib.mid"
   },
   "dependencies": {

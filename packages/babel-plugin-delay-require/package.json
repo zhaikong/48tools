@@ -1,12 +1,12 @@
 {
   "name": "@48tools/babel-plugin-delay-require",
   "version": "0.0.0",
-  "description": "将node模块延迟加载",
+  "description": "\u5c06node\u6a21\u5757\u5ef6\u8fdf\u52a0\u8f7d",
   "type": "commonjs",
   "main": "lib/index.cjs",
   "scripts": {
-    "start": "npm run clean && tsc --outDir lib --sourceMap --watch",
-    "dev": "npm run clean && tsc --outDir lib --sourceMap",
+    "start": "node init && npm run clean && tsc --outDir lib --sourceMap --watch",
+    "dev": "node init && npm run clean && tsc --outDir lib --sourceMap",
     "clean": "rimraf ./lib",
     "test": "node test/test.mjs",
     "debug": "node --inspect test/test.mjs debug"

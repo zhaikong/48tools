@@ -1,11 +1,11 @@
 {
   "name": "@48tools/help",
   "version": "0.0.0",
-  "description": "48tools本地帮助文件",
+  "description": "48tools\u672c\u5730\u5e2e\u52a9\u6587\u4ef6",
   "license": "GPL-3.0",
   "scripts": {
-    "start": "cross-env NODE_ENV=development gulp",
-    "build": "rimraf ./dist && gulp"
+    "start": "node init && cross-env NODE_ENV=development gulp",
+    "build": "node init && rimraf ./dist && gulp"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.16",
